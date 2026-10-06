@@ -82,6 +82,12 @@ const ICERIK = {
     liste: [
       {
         tip: "yeni",
+        tarih: "6 Ekim 2026",
+        baslik: "Ekim Ayı Toplantı Tarihi Belirlendi",
+        metin: "Eric Hoffer'ın <em>Kesin İnançlılar</em> eseri üzerine konuşacağımız toplantımızın tarihi <strong>11 Ekim 2026 pazar günü</strong> olarak belirlenmiştir. Toplantı mekanı yakında duyurulacaktır.",
+      },
+      {
+        tip: "geçmiş",
         tarih: "18 Temmuz 2026",
         baslik: "Temmuz Ayı Kitabı: Puslu Kıtalar Atlası",
         metin: "Temmuz ayında üzerine konuşacağımız kitabımız İhsan Oktay Anar'ın <em>Puslu Kıtalar Atlası</em> olarak belirlenmiştir. Toplantımız <strong>2 Ağustos 2026 pazar günü</strong> gerçekleştirilecektir.",
