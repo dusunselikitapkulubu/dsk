@@ -315,19 +315,28 @@ const ICERIK = {
     // Öne çıkan etkinlik. Kaldırmak için: one: null
     one: {
       kategori: "Kitap Toplantısı",
-      baslik: "Ekim Ayı Okuma Toplantısı",
-      aciklama: "Ekim ayında üzerine konuşacağımız eserimiz seçildi. Seçilen eser Eric Hoffer - <em>Kesin İnançlılar</em>. Toplantı tarihi ve mekanı yakında duyurulacaktır.",
+      baslik: "Kasım Ayı Okuma Toplantısı",
+      aciklama: "Kasım ayında üzerine konuşacağımız eserimiz seçildi. Seçilen eser Oğuz Atay - <em>Tehlikeli Oyunlar</em>. Toplantı tarihi ve mekanı yakında duyurulacaktır.",
       etiketler: ["Okuma", "Tartışma", "Etkinlik"],
       linkMetin: "",
       yazar: "MODS",
       tarih: "",
       sure: "",
-      gorsel: "assets/etkinlikler/kesin-inanclilar.jpg",
+      gorsel: "assets/etkinlikler/tehlikeli-oyunlar.jpg",
     },
 
     //İÇERİKLER "GİZLİ:TRUE" KOMUTUYLA GİZLENDİ. 
     // Etkinlik kartları. renk: "c1"..."c6" (boş bırakırsanız otomatik atanır)
     kartlar: [
+      {
+        kategori: "Kitap Toplantısı",
+        baslik: "Ekim Ayı Okuma Toplantısı",
+        aciklama: "Ekim ayında üzerine konuşacağımız eserimiz seçildi. Seçilen eser Eric Hoffer - <em>Kesin İnançlılar</em>. Toplantı tarihi 11 Ekim 2026 pazar günü.",
+        yazar: "MODS",
+        tarih: "11 Ekim 2026",
+        sure: "",
+        gorsel: "assets/etkinlikler/kesin-inanclilar.jpg",
+      },
       {
         kategori: "Kitap Toplantısı",
         baslik: "Eylül Ayı Okuma Toplantısı",
