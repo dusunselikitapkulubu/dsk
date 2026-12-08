@@ -82,6 +82,12 @@ const ICERIK = {
     liste: [
       {
         tip: "yeni",
+        tarih: "8 Aralık 2026",
+        baslik: "Kasım Ayı Toplantı Tarihi Belirlendi",
+        metin: "Oğuz Atay'ın <em>Tehlikeli Oyunlar</em> eseri üzerine konuşacağımız toplantımızın tarihi <strong>13 Aralık 2026 pazar günü</strong> olarak belirlenmiştir. Toplantı mekanı yakında duyurulacaktır.",
+      },
+      {
+        tip: "geçmiş",
         tarih: "6 Ekim 2026",
         baslik: "Ekim Ayı Toplantı Tarihi Belirlendi",
         metin: "Eric Hoffer'ın <em>Kesin İnançlılar</em> eseri üzerine konuşacağımız toplantımızın tarihi <strong>11 Ekim 2026 pazar günü</strong> olarak belirlenmiştir. Toplantı mekanı yakında duyurulacaktır.",
